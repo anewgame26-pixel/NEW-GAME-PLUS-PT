@@ -1,3 +1,4 @@
+import { KinguinBox } from "@/components/ui/KinguinBox";
 import { History, Compass, ListOrdered, Radar as RadarIcon } from "lucide-react";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
@@ -249,6 +250,11 @@ export default async function HomePage() {
 
         {/* 2. CONTEÚDO NOVO — grelha, propositadamente sem carrossel. */}
         <RecentContentGrid items={recentItems} />
+
+        {/* Publicidade: parceria Kinguin (identificada como afiliação). */}
+        <div className="mx-auto max-w-[1440px] px-4 py-6 lg:px-8">
+          <KinguinBox />
+        </div>
 
         {/* 2.5 VALE A PENA — fila com os 5 artigos mais recentes deste pilar. */}
         <ValePenaStrip articles={hourWithArticles} />
