@@ -116,6 +116,12 @@ export default function PrivacidadePage() {
                 . As estatísticas de visitas (Vercel Analytics) continuam a não usar
                 cookies.
               </p>
+              <p className="mt-3">
+                Algumas ligações do site são ligações de afiliado (por exemplo, para a
+                Kinguin, através da rede Admitad). Se clicares numa delas, esses
+                serviços podem colocar cookies no teu navegador para registar a compra
+                e atribuir-nos a comissão. Nós não temos acesso a esses dados.
+              </p>
             </section>
 
             <section>

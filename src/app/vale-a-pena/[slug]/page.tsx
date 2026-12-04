@@ -1,3 +1,4 @@
+import { KinguinBox } from "@/components/ui/KinguinBox";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Header } from "@/components/layout/Header";
@@ -131,6 +132,9 @@ export default async function UmaHoraComArtigoPage({ params }: ArtigoPageProps) 
       />
       <main>
         <HourWithArticleBody article={article} extraSlot={crossLinks} author={author} />
+        <div className="mx-auto max-w-3xl px-4 pb-10 lg:px-8">
+          <KinguinBox />
+        </div>
       </main>
       <Footer />
     </>

@@ -94,7 +94,11 @@ export default function PoliticaEditorialPage() {
               <p>
                 Podemos exibir publicidade (incluindo Google AdSense) para sustentar o
                 funcionamento do site. A publicidade é sempre claramente distinta do
-                conteúdo editorial e não influencia as análises. Mais detalhes na{" "}
+                conteúdo editorial e não influencia as análises. Também usamos ligações de
+                afiliado (por exemplo, para a loja Kinguin): se comprares através de um
+                destes links, podemos receber uma comissão, sem qualquer custo adicional
+                para ti. Estas ligações estão sempre assinaladas e não influenciam as
+                análises nem as notas. Mais detalhes na{" "}
                 <a href="/privacidade" className="text-primary underline">
                   Política de Privacidade
                 </a>
